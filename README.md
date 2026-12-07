@@ -10,6 +10,10 @@ The advent of Deep Neural Networks (DNNs) has empowered numerous computer-vision
 
 This work has been published by ACM Transactions on Internet Technology (ACM ToIT). Click [here](https://dl.acm.org/doi/10.1145/3571815) for our paper online. You can also refer to another relevant work [EdgeLD](https://github.com/fangvv/EdgeLD) from our team.
 
+![EdgeDI framework overview](fig2.png)
+
+*Figure: Overview of the EdgeDI framework — model compression via architecture design and distributed inference via adaptive workload partitioning across a heterogeneous IIoT cluster.*
+
 ## Required software
 
 - Python 3.7+
@@ -43,6 +47,7 @@ EdgeDI/
 ├── test.py             # Test entry (VGG-13 pruned variant)
 ├── time_test.py        # Per-block inference latency benchmarking
 ├── memory_test.py      # Per-block memory profiling
+├── fig2.png            # Framework overview figure (shown above)
 └── README.md
 ```
 
